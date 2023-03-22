@@ -14,6 +14,8 @@
 
 下周：空闲
 
+
+[竞拍](https://m.tb.cn/h.Ur1zsN7?tk=r6i8dQRyM1a) 商品为绿联扩展坞
 [联系我](https://xx025.github.io/pages/z9c3c4/)
 
 
