@@ -6,8 +6,6 @@
 但是，如果您预定下周的计划，本周的使用者有您价位的80%的优先权
 
 
-暂定位置为当前位置 高度 80px;
-
 （中国北京时间，）
 
 本周： 2023年3月21日-2023年3月28日
@@ -22,11 +20,17 @@
 
 广告样式如下：
 
-要求在图片上明确标注广告二字，下面超链接可选择放置，但同时也要表明广告
+要求在图片上明确标注广告二字，下面超链接可选择放置，但同时也要标明广告
 
 <a href="https://" target="_blank"><img src="https://imgs.loefairy.top/chatgpt3-icu.png" alt="https://example.com" style="height: 80px !important;width: auto !important;" ></a>
 
 - [👆https://example.com](https://) [广告]
 
 
+暂定位置为当前位置
 
+ 图片高度 80px; 宽度以当前图片宽度为最大比例宽度
+
+图片链接由您提供
+
+最终解释权以本人为准
