@@ -18,6 +18,15 @@
 [竞拍](https://m.tb.cn/h.Ur1zsN7?tk=r6i8dQRyM1a) 商品为绿联扩展坞
 [联系我](https://xx025.github.io/pages/z9c3c4/)
 
+----
+
+广告样式如下：
+
+要求在图片上明确标注广告二字，下面超链接可选择放置，但同时也要表明广告
+
+<a href="https://" target="_blank"><img src="https://imgs.loefairy.top/chatgpt3-icu.png" alt="https://example.com" style="height: 80px !important;width: auto !important;" ></a>
+
+- [👆https://example.com](https://) [广告]
 
 
 
