@@ -15,6 +15,8 @@
 
 [联系我](https://xx025.github.io/pages/z9c3c4/)
 
+[关于广告和道德](https://github.com/xx025/carrot/wiki/%E5%85%B3%E4%BA%8E%E5%B9%BF%E5%91%8A%E5%92%8C%E9%81%93%E5%BE%B7)
+
 ----
 
 广告样式如下：
