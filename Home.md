@@ -29,6 +29,13 @@
 
 [联系我](https://xx025.github.io/pages/z9c3c4/)
 
+
+截至2023年3月22日流量如下：
+
+![Snipaste_2023-03-23_10-57-38](https://user-images.githubusercontent.com/71559822/227089206-33849c5f-aeb2-41e7-b07c-b01921a853fc.png)
+
+
+
 ----
 
 广告样式如下：
