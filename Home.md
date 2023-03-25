@@ -39,7 +39,7 @@
 
 要求在图片上明确标注广告二字，下面超链接可选择放置，但同时也要标明广告
 
-<a href="https://" target="_blank"><img src="https://imgs.loefairy.top/chatgpt3-icu.png" alt="https://example.com" style="height: 80px !important;width: auto !important;" ></a>
+<a href="https://" target="_blank"><img src="https://st.ai55.cc/chatgpt3-icu.png" alt="https://example.com" style="height: 80px !important;width: auto !important;" ></a>
 
 - [👆https://example.com](https://) [广告]
 
