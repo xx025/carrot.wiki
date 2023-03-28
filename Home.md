@@ -27,10 +27,14 @@
 下周：[联系我](https://xx025.github.io/pages/z9c3c4/) 3月29日-4月4日
 > 时间日期没那么严格，会在28日晚上，更换内容
 
-截至2023年3月22日流量如下：
+截至2023年3月27日流量如下：
 
-![Snipaste_2023-03-23_10-57-38](https://user-images.githubusercontent.com/71559822/227089206-33849c5f-aeb2-41e7-b07c-b01921a853fc.png)
+![image](https://user-images.githubusercontent.com/71559822/228096235-fae836cb-7a1a-4c83-b6cc-4ec5949d79ed.png)
 
+
+百度统计
+
+![image](https://user-images.githubusercontent.com/71559822/228096321-58267ba3-16bb-4c17-aa02-7e42c3d9ff89.png)
 
 
 ----
