@@ -1,18 +1,18 @@
 
 
+
 #### 关于广告和道德
 
 我每天都会花时间处理issues 和 发布检查网站的可用性、友好性，
 
-我将仓库的内容发布到了cc-ai55-cc，这个网站上，这个网站我身边的很多小伙伴都在用，他们没有代理上网的能力，但是他们可以打开我的网站，点击我标记星星的网站来尝试和用Chatgpt更好的工作；这也是我想做的，和我对于他们的价值。
+我将仓库的内容发布到了cc-ai55-cc，这个网站上，这个网站我身边的很多小伙伴都在用，他们没有代理上网的能力，但是他们可以打开我的网站，点击我标记星星的网站来尝试和用ChatGPT更好的工作；这也是我想做的，和我对于他们的价值。
 
 考虑在不过分打扰用户的情况下防止一个广告位，来获得一点收入（除此处打赏外，本人无其他收入任何来源），我希望您能够认可我付出的精力和价值，并理解我这么做；
 
-如果您有什么想说给我的欢迎在issues区告诉我
+如果您有什么想说给我的欢迎在项目issues区告诉我
 
-----
 
-仓库页面有一个简单的广告位
+### 仓库页面有一个简单的广告位
 
 广告位为一周为一周期
 
@@ -20,21 +20,32 @@
 但是，如果您预定下周的计划，本周的使用者有您价位的80%的优先权
 
 
-（中国北京时间，）
-
-本周： 2023年3月21日-2023年3月28日
-
-下周：[联系我](https://xx025.github.io/pages/z9c3c4/) 3月29日-4月4日
-> 时间日期没那么严格，会在28日晚上，更换内容
-
-截至2023年3月27日流量如下：
-
-![image](https://user-images.githubusercontent.com/71559822/228096235-fae836cb-7a1a-4c83-b6cc-4ec5949d79ed.png)
 
 
-百度统计
+本周： 2023年3月29日-2023年4月24日
 
-![image](https://user-images.githubusercontent.com/71559822/228096321-58267ba3-16bb-4c17-aa02-7e42c3d9ff89.png)
+下周：[联系我](https://xx025.github.io/pages/z9c3c4/) 4月5日-4月11日
+> （中国北京时间）时间日期没那么严格，会在周期结束日晚上，更换内容
+
+#### 截至2023年3月28日流量如下：
+
+**GitHub**
+
+
+![image](https://user-images.githubusercontent.com/71559822/228447898-9a1c0f02-c5f9-4962-afbc-cabc7cca4b19.png)
+
+
+
+**发布站，百度统计**
+
+截至2023年3月29日，14点46分；（因为之前使用谷歌统计，不准确）
+
+![image](https://user-images.githubusercontent.com/71559822/228448772-9ec43870-d81d-48c8-b3b4-f5f9803054aa.png)
+
+
+**谷歌统计**
+
+![image](https://user-images.githubusercontent.com/71559822/228449352-b424120f-606d-4f17-9d33-2e9c1b74025d.png)
 
 
 ----
@@ -43,16 +54,16 @@
 
 要求在图片上明确标注广告二字，下面超链接可选择放置，但同时也要标明广告
 
-<a href="https://" target="_blank"><img src="https://st.ai55.cc/chatgpt3-icu.png" alt="https://example.com" style="height: 80px !important;width: auto !important;" ></a>
+<a href="https://" target="_blank"><img src="https://st.ai55.cc/adimg2" alt="https://example.com" style="height: 80px !important;width: auto !important;" ></a>
 
 - [👆https://example.com](https://) [广告]
 
 
 暂定位置为当前位置
 
- 图片高度 80px; 宽度以当前图片宽度为最大比例宽度
+图片高度 80px; 宽度最大不超过390px;
 
-图片链接由您提供
+图片链接可由您提供
 
 当然也有可能未来不提供广告位，和各种变故，也希望您能理解
 
