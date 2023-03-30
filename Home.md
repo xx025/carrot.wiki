@@ -38,14 +38,10 @@
 
 **发布站，百度统计**
 
-截至2023年3月29日，14点46分；（因为之前使用谷歌统计，不准确）
+截至2023年3月30日，22点11分；（因为之前使用谷歌统计，不准确）
 
-![image](https://user-images.githubusercontent.com/71559822/228448772-9ec43870-d81d-48c8-b3b4-f5f9803054aa.png)
+![image](https://user-images.githubusercontent.com/71559822/228863781-032248b7-8822-4207-b3fa-1600b266e9c7.png)
 
-
-**谷歌统计**
-
-![image](https://user-images.githubusercontent.com/71559822/228449352-b424120f-606d-4f17-9d33-2e9c1b74025d.png)
 
 
 ----
